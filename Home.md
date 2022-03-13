@@ -8,8 +8,8 @@
 
 **Approaches:**
 * _Illustrating How To Run The Application_
-* _Illustrating How Can 1 User Connect To The Server_
-* _Illustrating How can 2 Users Communicate_
+* _Illustrating How Can A Single User Connect To The Server_
+* _Illustrating How Can 2 Users Communicate_
 * _Illustrating How Can A Single User Upload A File To The Server_
 * _Illustrating How Can A Single User Download/Save A File From The Application_
 * _Illustrating The Classes U.M.L_
