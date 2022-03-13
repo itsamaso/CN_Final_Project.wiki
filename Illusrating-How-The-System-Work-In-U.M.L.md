@@ -18,5 +18,5 @@
 
 ### Packets:
 * _As we can notice - each one of the previous steps has its own packets that are responsible to perform the required mission.
-Each packet has its own specifications well-detailed at: _
+Each packet has its own specifications well-detailed at: [Illustrating How Each Packet Was Built Of](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Each-Packet-Was-Built-Of)_
 
