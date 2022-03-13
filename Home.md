@@ -7,13 +7,13 @@
 **As we stated in the README - our project is based on a chatting application. In our wiki, we will be elaborating how does our application mechanism work.**
 
 **Approaches:**
-* _Illustrating How To Run The Application_
-* _Illustrating How Can A Single User Connect To The Server_
-* _Illustrating How Can 2 Users Communicate_
-* _Illustrating How Can A Single User Upload A File To The Server_
-* _Illustrating How Can A Single User Download/Save A File From The Application_
+* _[Illustrating How To Run The Application](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-To-Run-The-Application)_
+* _[Illustrating How Can A Single User Connect To The Server](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-A-Single-User-Connect-To-The-Server)_
+* _[Illustrating How Can 2 Users Communicate](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-2-Users-Communicate)_
+* _[Illustrating How Can A Single User Upload A File To The Server](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-A-Single-User-Upload-A-File-To-The-Server)_
+* _[Illustrating How Can A Single User Download/Save A File From The Application](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-A-Single-User-Download-Or-Save-A-File-From-The-Application)_
 * _[Illustrating The Classes U.M.L](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-The-Classes-U.M.L)_
-* _Illustrating How Each Packet Was Built Of_
+* _[Illustrating How Each Packet Was Built Of](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Each-Packet-Was-Built-Of)_
 
 
 
