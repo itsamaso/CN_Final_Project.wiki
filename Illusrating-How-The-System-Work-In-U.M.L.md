@@ -16,3 +16,7 @@
 ## Getting Server Files:
 ![GetServerFiles](https://user-images.githubusercontent.com/101502571/158064485-ede99100-18bb-47cb-8732-8fe936223b30.png)
 
+### Packets:
+* _As we can notice - each one of the previous steps has its own packets that are responsible to perform the required mission.
+Each packet has its own specifications well-detailed at: _
+
