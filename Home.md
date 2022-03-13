@@ -12,7 +12,7 @@
 * _Illustrating How Can 2 Users Communicate_
 * _Illustrating How Can A Single User Upload A File To The Server_
 * _Illustrating How Can A Single User Download/Save A File From The Application_
-* _Illustrating The Classes U.M.L_
+* _[Illustrating The Classes U.M.L](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-The-Classes-U.M.L)_
 * _Illustrating How Each Packet Was Built Of_
 
 
