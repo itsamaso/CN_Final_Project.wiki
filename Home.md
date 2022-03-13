@@ -6,7 +6,7 @@
 
 **As we stated in the README - our project is based on a chatting application. In our wiki, we will be elaborating how does our application mechanism work.**
 
-**Approaches:**
+**Objectives:**
 * _[Illustrating How To Run The Application](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-To-Run-The-Application)_
 * _[Illustrating How Can A Single User Connect To The Server](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-A-Single-User-Connect-To-The-Server)_
 * _[Illustrating How Can 2 Users Communicate](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-2-Users-Communicate)_
