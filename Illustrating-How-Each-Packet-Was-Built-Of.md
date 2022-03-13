@@ -1,6 +1,6 @@
-The first two octets of every packet determine the type of the packet.
+_* The first two octets of every packet determine the type of the packet._
 
-### PACKET TYPE #1: SESSION REQUEST (CLIENT -> SERVER)
+## PACKET TYPE #1: SESSION REQUEST (CLIENT -> SERVER)
 
 ```
 +-------+------------------------------------------------------+
