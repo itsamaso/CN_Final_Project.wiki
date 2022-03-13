@@ -1,7 +1,7 @@
 **ServerProtocol:** 
 * _This class is used to create a datagram socket for the server using loop.create_datagram_endpoint command._
 
-Server:
+**Server:**
 * _This class handles the server state (files & sessions)._
 
 **ClientProtocol:**
