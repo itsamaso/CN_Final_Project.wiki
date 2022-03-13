@@ -1,6 +1,8 @@
-_* The first two octets of every packet determine the type of the packet._
+<h2 align="center">:package:    Packets Clarification    :package:</h2>
 
-## PACKET TYPE #1: SESSION REQUEST (CLIENT -> SERVER)
+* _The first two octets of every packet determine the type of the packet._
+
+### PACKET TYPE #1: SESSION REQUEST (CLIENT -> SERVER)
 
 ```
 +-------+------------------------------------------------------+
@@ -35,12 +37,9 @@ _* The first two octets of every packet determine the type of the packet._
 +-------+------------------------------------------------------+
 ```
 
-If the user does not send any packet after a given amount of time (currently, thirty seconds),
- the server assumes that the user has disconnected and closes the session. In order to prevent this, the client should, in the event that it wishes to continue with the session, send this message in order to preserve it.
+* _If the user does not send any packet after a given amount of time (currently, thirty seconds), the server assumes that the user has disconnected and closes the session. In order to prevent this, the client should, in the event that it wishes to continue with the session, send this message in order to preserve it._
 
- Notice that other session actions (sending messages, broadcasting messages, uploading files) also refresh the session, so this packet should only be sent from the client when it is idle.
-
- On success, the server replies with a 'SESSION COOKIE' message.
+* _Notice that other session actions (sending messages, broadcasting messages, uploading files) also refresh the session, so this packet should only be sent from the client when it is idle. On success, the server replies with a 'SESSION COOKIE' message._
 
 ### PACKET TYPE #5: USERS REQUEST (CLIENT -> SERVER)
 
@@ -117,7 +116,7 @@ If the user does not send any packet after a given amount of time (currently, th
 ```
 
 ### PACKET TYPE #11: BROADCAST REQUEST (CLIENT -> SERVER)
-
+```
 +-------+------------------------------------------------------+
 | SIZE  | DESCRIPTION                                          |
 +-------+------------------------------------------------------+
@@ -127,7 +126,7 @@ If the user does not send any packet after a given amount of time (currently, th
 | 0002h | LENGTH L1 OF MESSAGE BLOB (SZ1 = L1 * 1)             |
 | SZ1   | MESSAGE BLOB                                         |
 +-------+------------------------------------------------------+
-
+```
 ### PACKET TYPE #12: BROADCAST RESPONSE (SERVER -> CLIENT)
 
 ```
