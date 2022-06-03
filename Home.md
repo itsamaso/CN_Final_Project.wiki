@@ -8,7 +8,7 @@
 
 **Objectives:**
 * _[Illustrating How The System Work In U.M.L](https://github.com/itsamaso/CN_Final_Project/wiki/Illusrating-How-The-System-Work-In-U.M.L)_
-* _[Illustrating How To Run The Application](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-To-Run-The-Application)_
+* _[Explaining How To Run The System](https://github.com/itsamaso/CN_Final_Project/wiki/Explaining-How-To-Run-The-System)_
 * _[Illustrating How Can 2 Users Or More Communicate](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-Can-2-Users-Or-More-Communicate)_
 * _[Illustrating How To Upload And Then Save Or Download A Wanted File](https://github.com/itsamaso/CN_Final_Project/wiki/Illustrating-How-To-Upload-And-Then-Save-Or-Download-A-Wanted-File)_
 * _[Explaining Classes Roles](https://github.com/itsamaso/CN_Final_Project/wiki/Explaining-Classes-Roles)_
